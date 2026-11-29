@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Selamat Ulang Tahun, Nia — Di Bawah Langit yang Sama ✨</title>
+  <title>Selamat Ulang Tahun, Sayanggg — Di Bawah Langit yang Sama ✨</title>
 
   <!-- Google Fonts: Playfair Display, Dancing Script, dan Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1079,7 +1079,7 @@
       // 1. Identitas
       namaPacar: "Nia",
       namaPengirim: "Ichsan",
-      tanggalUlangTahun: "Hari Spesialmu ✨", // Ganti dengan tanggal ulang tahun Nia, misal: "27 November 2026"
+      tanggalUlangTahun: "Hari Spesialmu ✨",
 
       // 2. Subjudul Hero
       subjudulHero:
@@ -1105,7 +1105,7 @@
         "Doa aku buat kamu nggak muluk-muluk—semoga semua yang lagi kamu usahain sekarang dilancarin, apa yang udah lama kamu pengenin bisa pelan-pelan kesampean, dan hari-harimu ke depan lebih banyak ketawanya daripada capeknya.",
         "Jaga kesehatan terus ya, jangan keseringan begadang, dan jangan terlalu keras sama diri sendiri. Kalau lagi capek atau banyak pikiran, istirahat sebentar nggak apa-apa kok.",
         "Walaupun tahun ini aku baru bisa ngucapin lewat layar dan belum bisa ngerayain langsung bareng kamu, doa aku selalu yang paling baik buat kamu. Semoga nanti kita udah bisa rayain bareng langsung ya.",
-        "Sekali lagi selamat ulang tahun, Sayanggg. Makasih udah lahir ke dunia dan jadi hal paling nyenengin di hariku. Sehat-sehat terus dan bahagia selalu!".
+        "Sekali lagi selamat ulang tahun, Sayanggg. Makasih udah lahir ke dunia dan jadi hal paling nyenengin di hariku. Sehat-sehat terus dan bahagia selalu!"
       ],
 
       // 6. Tab A: 4 Momen Favorit Meski Lewat Layar (Berbasis Ilustrasi SVG Khusus)
@@ -1144,6 +1144,69 @@
         }
       ],
 
+      // 7. Tab B: Daftar Janji Pertemuan Pertama
+      janjiPertemuan: [
+        {
+          ikon: "🫂",
+          judul: "Pelukan Pertama yang Paling Lama",
+          detail: "Begitu ketemu langsung, kita bayar lunas semua pelukan virtual yang selama ini cuma bisa lewat layar."
+        },
+        {
+          ikon: "📸",
+          judul: "Foto Berdua Pertama Kali",
+          detail: "Akhirnya punya foto beneran berdua buat ngisi galeri kenangan kita, bukan cuma screenshot video call."
+        },
+        {
+          ikon: "🍜",
+          judul: "Makan Bareng & Ngobrol Tanpa Batas Waktu",
+          detail: "Makan makanan favoritmu sambil ngobrol ngalor-ngidul tanpa takut sinyal putus atau baterai habis."
+        },
+        {
+          ikon: "🌅",
+          judul: "Jalan Santai Sampai Sore",
+          detail: "Keliling berdua, cerita hal-hal random, dan menikmati waktu bareng tanpa perlu buru-buru pulang."
+        },
+        {
+          ikon: "🎂",
+          judul: "Rayain Ulang Tahun Berikutnya Berdampingan",
+          detail: "Nanti ada waktunya kita tiup lilin bareng langsung di satu meja, bukan dari kota yang berbeda lagi."
+        }
+      ],
+
+      // 8. 6 Kartu Alasan Ichsan Sayang Nia
+      alasanSayang: [
+        {
+          ikon: "💬",
+          judul: "Selalu Nyaman Diajak Ngobrol",
+          isi: "Mau bahas hal serius sampai cerita receh sebelum tidur, ngobrol sama kamu nggak pernah terasa membosankan."
+        },
+        {
+          ikon: "🤍",
+          judul: "Sabar Menghadapi Jarak",
+          isi: "Makasih udah mau sama-sama berjuang dan tetap bertahan walaupun kita masih jauh-jauhan."
+        },
+        {
+          ikon: "🎧",
+          judul: "Suara Kamu Selalu Bikin Tenang",
+          isi: "Capek seharian rasanya langsung reda tiap kali dengar suara dan ketawa kamu di telepon."
+        },
+        {
+          ikon: "✨",
+          judul: "Perhatian Kecil yang Tulus",
+          isi: "Hal-hal sederhana kayak nanyain udah makan atau nyuruh istirahat selalu berhasil bikin hariku hangat."
+        },
+        {
+          ikon: "🌙",
+          judul: "Jadi Tempat Pulang Paling Nyaman",
+          isi: "Walaupun belum ketemu langsung, cerita ke kamu selalu bikin beban di pikiran jadi jauh lebih ringan."
+        },
+        {
+          ikon: "💖",
+          judul: "Karena Kamu Jadi Dirimu Sendiri",
+          isi: "Nggak perlu jadi orang lain—apa adanya kamu itu udah lebih dari cukup buat bikin aku bersyukur tiap hari."
+        }
+      ],
+
       // 9. Pesan Setelah Terbangkan Lentera & Kalimat Penutup
       pesanLenteraTerkirim:
         "Lentera harapanmu sudah melayang tinggi ke langit malam ✨ Aku ikut mengaminkan setiap kata di dalamnya, Nia.",
@@ -1162,7 +1225,6 @@
         this.stepIndex = 0;
         this.timerId = null;
 
-        // Melodi lembut kotak musik "Selamat Ulang Tahun"
         this.melody = [
           { note: 392.00, bass: 261.63, dur: 0.38 },
           { note: 392.00, bass: null,   dur: 0.24 },
@@ -1367,7 +1429,6 @@
     function animateStarrySky() {
       starryCtx.clearRect(0, 0, starryCanvas.width, starryCanvas.height);
 
-      // Gambar bintang berkelip lembut
       for (const s of stars) {
         s.phase += s.speed;
         const twinkle = 0.3 + 0.7 * (0.5 + 0.5 * Math.sin(s.phase));
@@ -1380,7 +1441,6 @@
         starryCtx.restore();
       }
 
-      // Gambar partikel cahaya & hati melayang naik
       for (let i = 0; i < glowParticles.length; i++) {
         const p = glowParticles[i];
         p.y += p.vy;
@@ -1589,7 +1649,6 @@
       hugCount++;
       document.getElementById("hugCounterBadge").textContent = `${hugCount} Pelukan Terkirim 🤍`;
 
-      // Pilih pesan LDR acak yang berbeda dari sebelumnya
       let idx = Math.floor(Math.random() * CONFIG.pesanPelukanLDR.length);
       if (idx === lastHugMsgIdx && CONFIG.pesanPelukanLDR.length > 1) {
         idx = (idx + 1) % CONFIG.pesanPelukanLDR.length;
@@ -1604,7 +1663,6 @@
         msgBox.classList.add("border-roseGold/45");
       }, 140);
 
-      // Animasi hati & kilau terbang melintasi kurva bezier dari Ichsan ke Nia
       const burstLayer = document.getElementById("hugBurstLayer");
       const emojis = ["🤍", "✨", "💖"];
       emojis.forEach((symbol, i) => {
@@ -1622,7 +1680,6 @@
 
           function step(now) {
             const t = Math.min(1, (now - startTime) / duration);
-            // Kurva Bezier Kuadratik dari (58,88) -> kontrol (210, 6+offset) -> (362,88)
             const inv = 1 - t;
             const x = inv * inv * 58 + 2 * inv * t * 210 + t * t * 362;
             const y = inv * inv * 88 + 2 * inv * t * (6 + arcOffset) + t * t * 88;
@@ -1820,7 +1877,6 @@
      * ======================================================================= */
     let activeMomentIndex = 0;
 
-    // 4 Ilustrasi SVG Estetik Khusus Momen LDR (bebas broken image)
     function getMomentArtworkSVG(id) {
       if (id === "notif") {
         return `
@@ -1835,22 +1891,17 @@
             <rect width="280" height="210" fill="url(#artNotifBg)" />
             <circle cx="220" cy="40" r="46" fill="#E8A0AE" fill-opacity="0.18" />
             <circle cx="52" cy="170" r="38" fill="#F8E3A8" fill-opacity="0.14" />
-            <!-- Siluet HP Elegan -->
             <rect x="86" y="24" width="108" height="162" rx="18" fill="#151830" stroke="#F8E3A8" stroke-opacity="0.55" stroke-width="2" />
             <rect x="122" y="32" width="36" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.25" />
-            <!-- Jam malam -->
             <text x="140" y="64" text-anchor="middle" fill="#F8E3A8" font-size="18" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">22:17</text>
-            <!-- Kartu Notifikasi Pesan dari Nia -->
             <rect x="96" y="78" width="88" height="42" rx="10" fill="#FFF6F2" fill-opacity="0.94" />
             <circle cx="111" cy="99" r="8" fill="#E8A0AE" />
             <text x="111" y="102" text-anchor="middle" fill="#FFF" font-size="9">♥</text>
             <rect x="124" y="90" width="46" height="5" rx="2.5" fill="#D47387" />
             <rect x="124" y="100" width="52" height="4.5" rx="2.2" fill="#8D6E75" fill-opacity="0.55" />
             <rect x="124" y="108" width="34" height="4.5" rx="2.2" fill="#8D6E75" fill-opacity="0.4" />
-            <!-- Bubble Hati Kecil -->
             <rect x="108" y="130" width="64" height="22" rx="11" fill="#E8A0AE" fill-opacity="0.25" stroke="#E8A0AE" stroke-width="1" />
             <text x="140" y="145" text-anchor="middle" fill="#FCEAE6" font-size="10" font-family="Plus Jakarta Sans, sans-serif">Lagi apa? 🤍</text>
-            <!-- Bintang kecil -->
             <text x="52" y="62" fill="#F8E3A8" font-size="13">✦</text>
             <text x="218" y="146" fill="#F8E3A8" font-size="11">✧</text>
           </svg>
@@ -1870,10 +1921,8 @@
             <rect width="280" height="210" fill="url(#artCallBg)" />
             <circle cx="140" cy="95" r="72" fill="#E8A0AE" fill-opacity="0.12" />
             <circle cx="140" cy="95" r="46" fill="#F8E3A8" fill-opacity="0.12" />
-            <!-- Ikon Call & Avatar -->
             <circle cx="140" cy="70" r="24" fill="#221A3B" stroke="#F8E3A8" stroke-width="2" />
             <text x="140" y="77" text-anchor="middle" font-size="20">🎧</text>
-            <!-- Gelombang Suara -->
             <g fill="#F8E3A8">
               <rect x="64" y="114" width="6" height="22" rx="3" class="sound-bar" style="animation-delay:0s" />
               <rect x="78" y="106" width="6" height="38" rx="3" fill="#E8A0AE" class="sound-bar" style="animation-delay:0.15s" />
@@ -1905,7 +1954,6 @@
               </linearGradient>
             </defs>
             <rect width="280" height="210" fill="url(#artSupportBg)" />
-            <!-- Dua Bintang / Hati Terhubung Cahaya -->
             <path d="M 65 118 Q 140 42 215 118" fill="none" stroke="#F8E3A8" stroke-width="2" stroke-dasharray="5 6" opacity="0.85" />
             <circle cx="65" cy="118" r="24" fill="#E8A0AE" fill-opacity="0.22" />
             <circle cx="65" cy="118" r="14" fill="#FFF6F2" fill-opacity="0.92" />
@@ -1915,7 +1963,6 @@
             <circle cx="215" cy="118" r="14" fill="#FFF6F2" fill-opacity="0.92" />
             <text x="215" y="123" text-anchor="middle" font-size="13">✨</text>
 
-            <!-- Cahaya Hati di Tengah -->
             <circle cx="140" cy="76" r="22" fill="#F8E3A8" fill-opacity="0.22" />
             <path d="M140 88 C140 88 127 79 127 71 C127 66.5 130.8 64 134.5 64 C137 64 139 65.6 140 67.3 C141 65.6 143 64 145.5 64 C149.2 64 153 66.5 153 71 C153 79 140 88 140 88 Z" fill="#F8E3A8" />
 
@@ -1926,7 +1973,6 @@
         `;
       }
 
-      // Default: Menatap Langit yang Sama
       return `
         <svg viewBox="0 0 280 210" class="w-full h-full">
           <defs>
@@ -1937,19 +1983,15 @@
             </linearGradient>
           </defs>
           <rect width="280" height="210" fill="url(#artSkyBg)" />
-          <!-- Bulan Sabit Bercahaya -->
           <circle cx="144" cy="68" r="34" fill="#F8E3A8" fill-opacity="0.16" />
           <path d="M150 45 A23 23 0 1 0 165 84 A18 18 0 1 1 150 45 Z" fill="#F8E3A8" />
-          <!-- Bintang Jatuh -->
           <line x1="56" y1="44" x2="100" y2="66" stroke="#E8A0AE" stroke-width="1.8" stroke-linecap="round" opacity="0.85" />
           <circle cx="100" cy="66" r="2.2" fill="#FFF6F2" />
-          <!-- Taburan bintang -->
           <circle cx="42" cy="76" r="1.5" fill="#FFFFFF" opacity="0.8" />
           <circle cx="88" cy="34" r="1.4" fill="#F8E3A8" opacity="0.85" />
           <circle cx="212" cy="48" r="1.8" fill="#FFFFFF" opacity="0.8" />
           <circle cx="236" cy="84" r="1.4" fill="#E8A0AE" opacity="0.85" />
           <circle cx="192" cy="96" r="1.2" fill="#F8E3A8" opacity="0.7" />
-          <!-- Siluet Bukit Malam -->
           <path d="M0 164 Q70 132 145 158 Q215 182 280 144 L280 210 L0 210 Z" fill="#14132B" />
           <path d="M0 180 Q95 154 185 178 Q240 192 280 172 L280 210 L0 210 Z" fill="#0D0F21" />
           <text x="140" y="192" text-anchor="middle" fill="#F8E3A8" font-size="10.5" letter-spacing="1.4" font-family="Plus Jakarta Sans, sans-serif">SATU LANGIT, SATU RINDU</text>
@@ -2026,7 +2068,7 @@
       updateMomentModal();
     });
 
-    // TAB B: DAFTAR JANJI PERTEMUAN PERTAMA (INTERACTIVE BUCKET LIST)
+    // TAB B: DAFTAR JANJI PERTEMUAN PERTAMA
     const lockedPromises = new Set();
 
     function renderPromisesList() {
@@ -2112,7 +2154,6 @@
       }
     }
 
-    // Switching Tab A <-> Tab B
     const tabMomentsBtn = document.getElementById("tabMomentsBtn");
     const tabPromisesBtn = document.getElementById("tabPromisesBtn");
     const tabMomentsPanel = document.getElementById("tabMomentsPanel");
@@ -2163,7 +2204,6 @@
 
         card.innerHTML = `
           <div class="flip-card-inner">
-            <!-- Depan -->
             <div class="flip-card-front glass-night rounded-3xl p-6 shadow-glassNight flex flex-col items-center justify-center text-center border border-goldSoft/25 hover:border-roseGold/60 transition-colors">
               <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-goldBright mb-3">
                 Alasan #${index + 1}
@@ -2175,7 +2215,6 @@
               <span class="text-xs text-roseGold/90 mt-2">Ketuk untuk membuka ✨</span>
             </div>
 
-            <!-- Belakang -->
             <div class="flip-card-back rounded-3xl p-6 shadow-glowRose flex flex-col items-center justify-center text-center text-[#35232A] bg-gradient-to-br from-[#FFF6F2] via-[#FCEAE6] to-[#F4CBD5] border border-goldBright/60">
               <span class="text-2xl mb-2">${reason.ikon}</span>
               <h3 class="font-serif text-lg font-bold text-roseDeep mb-2">${escapeHtml(reason.judul)}</h3>
